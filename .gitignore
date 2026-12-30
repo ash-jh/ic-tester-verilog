@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Build & Compiled Outputs
+dist/
+build/
+__pycache__/
+*.py[cod]
+
+# Logs & Temporary Files
+*.log
+*.tmp
+.cache/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
