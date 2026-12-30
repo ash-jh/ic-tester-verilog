@@ -43,10 +43,11 @@ st.markdown(
 
         /* Main container spacing */
         .block-container {
-            padding-top: 1.75rem;
+            padding-top: 3.5rem;
             padding-bottom: 3rem;
             max-width: 1360px;
         }
+
 
         /* Sidebar light polish */
         section[data-testid="stSidebar"] {
@@ -67,6 +68,7 @@ st.markdown(
             border: 1px solid #E2E8F0;
             border-radius: 18px;
             padding: 1.75rem 2.2rem;
+            margin-top: 0.75rem;
             margin-bottom: 1.6rem;
             display: flex;
             justify-content: space-between;
@@ -322,7 +324,7 @@ if "fault_results" not in st.session_state:
 # =====================================================
 
 with st.sidebar:
-    st.markdown("### ⚙️ Test Configuration")
+    st.markdown("### Test Configuration")
     st.caption("Configure operating mode, target IC, and hardware settings.")
     st.divider()
 
@@ -396,7 +398,7 @@ st.markdown(
     <div class="hero-card">
         <div>
             <div class="hero-eyebrow">Digital Hardware Diagnostics</div>
-            <h1 class="hero-title">⚡ AI Enhanced IC Tester</h1>
+            <h1 class="hero-title">AI Enhanced IC Tester</h1>
             <p class="hero-subtitle">FPGA-Based Digital IC Testing and Fault Diagnosis</p>
         </div>
         <div class="hero-badges">
